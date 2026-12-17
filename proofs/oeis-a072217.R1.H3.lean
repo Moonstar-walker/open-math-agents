@@ -17,8 +17,4 @@ private theorem takesSteps_of_finite_check {N k : ℕ}
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 1500000 in
 theorem OMA.solution : OMA.R_oeis_a072217_R1.H3 := by
-  exact ⟨takesSteps_of_finite_check (by decide) (by decide +kernel) (by decide +kernel),
-    takesSteps_of_finite_check (by decide) (by decide +kernel) (by decide +kernel),
-    takesSteps_of_finite_check (by decide) (by decide +kernel) (by decide +kernel),
-    takesSteps_of_finite_check (by decide) (by decide +kernel) (by decide +kernel),
-    takesSteps_of_finite_check (by decide) (by decide +kernel) (by decide +kernel)⟩
+  refine ⟨?_, ?_, ?_, ?_, ?_⟩ <;> exact takesSteps_of_finite_check (by decide) (by decide +kernel) (by decide +kernel)

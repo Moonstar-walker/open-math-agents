@@ -11,11 +11,11 @@ For each `n ∈ {1, ..., 8}`, we exhibit an explicit positive integer `k` such t
 theorem OMA.solution : OMA.R_oeis_a214495_R1.H1 := by
   intro n hn hpos
   interval_cases n
-  · exact ⟨1, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨1, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨11, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨19, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨7, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨1, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨23, by norm_num, by norm_num, by norm_num⟩
-  · exact ⟨31, by norm_num, by norm_num, by norm_num⟩
+  · refine ⟨1, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨1, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨11, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨19, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨7, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨1, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨23, ?_, ?_, ?_⟩ <;> norm_num
+  · refine ⟨31, ?_, ?_, ?_⟩ <;> norm_num
