@@ -6,8 +6,4 @@ import OMAReductions.R_Erdos1065_erdos_1065_parts_i_R2
 
 /-- Seed: `7 = 2^1 · 3 + 1`. -/
 theorem OMA.solution : OMA.R_Erdos1065_erdos_1065_parts_i_R2.H1 := by
-  refine ⟨7, ?_⟩
-  refine ⟨3, 1, ?_, ?_, ?_⟩
-  · decide
-  · decide
-  · decide
+  refine ⟨7, 3, 1, ?_, ?_, ?_⟩ <;> decide
