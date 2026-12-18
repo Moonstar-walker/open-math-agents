@@ -11,11 +11,11 @@ theorem OMA.solution : OMA.R_oeis_a309358_R1.H2 := by
   unfold OMA.R_oeis_a309358_R1.H2
   intro t ht2 ht10
   interval_cases t
-  · exact a309358_np _ 73 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 17 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 353 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 19841 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 1265011073 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 257 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 10753 (by norm_num) (by decide +kernel) (by decide +kernel)
-  · exact a309358_np _ 1514497 (by norm_num) (by decide +kernel) (by decide +kernel)
+  · refine a309358_np _ 73 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 17 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 353 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 19841 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 1265011073 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 257 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 10753 ?_ ?_ ?_ <;> decide +kernel
+  · refine a309358_np _ 1514497 ?_ ?_ ?_ <;> decide +kernel

@@ -23,11 +23,11 @@ theorem H1_holds : OMA.R_oeis_a177801_R1.H1 := by
   refine ⟨67, fun i hi => ?_⟩
   have hi5 : i < 5 := by omega
   interval_cases i
-  · rw [show 67 + 0 = 67 from rfl, q67]; norm_num [Evil]
-  · rw [show 67 + 1 = 68 from rfl, q68]; norm_num [Evil]
-  · rw [show 67 + 2 = 69 from rfl, q69]; norm_num [Evil]
-  · rw [show 67 + 3 = 70 from rfl, q70]; norm_num [Evil]
-  · rw [show 67 + 4 = 71 from rfl, q71]; norm_num [Evil]
+  · simp [q67]; norm_num [Evil]
+  · simp [q68]; norm_num [Evil]
+  · simp [q69]; norm_num [Evil]
+  · simp [q70]; norm_num [Evil]
+  · simp [q71]; norm_num [Evil]
 
 end OMA.F1A177801
 

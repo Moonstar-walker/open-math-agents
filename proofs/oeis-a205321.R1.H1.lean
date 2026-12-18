@@ -10,15 +10,15 @@ Explicit twin-prime witnesses `k = 0, 11, 1, 11, 4, 11, 13, 116, 34, 14, 241, 44
 theorem OMA.solution : OMA.R_oeis_a205321_R1.H1 := by
   intro n hhi hpos
   interval_cases n
-  · exact ⟨0, by norm_num, by norm_num⟩
-  · exact ⟨11, by norm_num, by norm_num⟩
-  · exact ⟨1, by norm_num, by norm_num⟩
-  · exact ⟨11, by norm_num, by norm_num⟩
-  · exact ⟨4, by norm_num, by norm_num⟩
-  · exact ⟨11, by norm_num, by norm_num⟩
-  · exact ⟨13, by norm_num, by norm_num⟩
-  · exact ⟨116, by norm_num, by norm_num⟩
-  · exact ⟨34, by norm_num, by norm_num⟩
-  · exact ⟨14, by norm_num, by norm_num⟩
-  · exact ⟨241, by norm_num, by norm_num⟩
-  · exact ⟨44, by norm_num, by norm_num⟩
+  · refine ⟨0, ?_, ?_⟩ <;> norm_num
+  · refine ⟨11, ?_, ?_⟩ <;> norm_num
+  · refine ⟨1, ?_, ?_⟩ <;> norm_num
+  · refine ⟨11, ?_, ?_⟩ <;> norm_num
+  · refine ⟨4, ?_, ?_⟩ <;> norm_num
+  · refine ⟨11, ?_, ?_⟩ <;> norm_num
+  · refine ⟨13, ?_, ?_⟩ <;> norm_num
+  · refine ⟨116, ?_, ?_⟩ <;> norm_num
+  · refine ⟨34, ?_, ?_⟩ <;> norm_num
+  · refine ⟨14, ?_, ?_⟩ <;> norm_num
+  · refine ⟨241, ?_, ?_⟩ <;> norm_num
+  · refine ⟨44, ?_, ?_⟩ <;> norm_num
